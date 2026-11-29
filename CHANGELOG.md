@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.16.10 (2026-11-29)
+
+- Fixed: pressing a toolbar grip in a main-window tray closed an open auto-hide flyout, so the toolbar could not be dragged into it. The flyout now stays open for a grip drag, including from a pane in a floating window, and closes when the drag ends, unless the toolbar was docked in it.
+- Fixed: a docked toolbar dragged in one gesture onto a pane edge or another tray floated instead of docking there. The main-window tray it leaves now keeps its size until the button comes up, so the panes no longer move under the pointer.
+- Escape during a toolbar drag puts a toolbar that started docked back in its tray, including after it had torn off. A toolbar that started floating stays floating.
+- Every part of a floating toolbar can be restyled from XAML. `DockToolBarFloatFrame` is the window's fill, outline, and resize strips (`PART_RightEdge`, `PART_BottomEdge`). `DockToolBarClose` is the caption's close button, and `DockToolBarOverflow` is the chevron of a toolbar wrapped into rows. The default look is unchanged in every theme.
+- `DockManager.ToolBarPaneTargets` sets which panes take toolbars: all, document panes, or tool panes. The main window always does. A toolbar on a pane that no longer takes toolbars moves to the main window's top tray.
+- `CanFloat` on `DockToolBar` and `DockToolBarItem`. When false, the toolbar cannot be undocked and moves only within its own tray. A toolbar that is already floating can still be docked back, and then stays docked.
+- `DockManager.ToolBarStyle` and `ToolBarStyleSelector` style the toolbars that have no `Style` of their own, including the custom toolbars SmartDock creates. Before, a style you put on your own toolbars missed the custom ones, so they could look different from the rest.
+- A toolbar next to one that wraps to more rows, in a shared floating window or a docked band, now fills the whole band. Before, it stopped at its own height and the strip under it showed the empty window behind. The buttons stay the size they had in one line, at the start of the band.
+
 ## 0.16.9 (2026-11-28)
 
 - `DockManager.FloatWindowBoundsChanged` fires once when a floating window finishes moving or resizing, and when SmartDock shows, maximizes, or restores one. A caption drag or an edge resize does not fire it on each mouse step. Docking the window does not fire it. `LayoutChanged` still does not fire for a float move.
