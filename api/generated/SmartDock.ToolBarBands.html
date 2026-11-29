@@ -990,7 +990,8 @@ main window. A pane edge that lies within <a class="xref" href="SmartDock.ToolBa
 <a class="xref" href="SmartDock.ToolBarBands.html#SmartDock_ToolBarBands_EdgeSlop">EdgeSlop</a> inward, so it stays reachable. A point in a pane's <a class="xref" href="SmartDock.ToolBarSite.html#SmartDock_ToolBarSite_Cover">Cover</a> skips
 the window bands, trays, and edges under it. That pane's own bands, trays, and edge still run, in that order, and
 the edge zone is the pane's own bounds, so a point on the flyout caption floats. A floating pane window is not a target: its outside edges,
-bands, and trays are skipped, and a pane inside it still docks. Anything else floats. No allocations.</p>
+bands, and trays are skipped, and a pane inside it still docks. A <a class="xref" href="SmartDock.ToolBarSite.html#SmartDock_ToolBarSite_Closed">Closed</a> pane is never the
+drop: its own bands, trays, and edges are skipped, and the window around it still docks. Anything else floats. No allocations.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -1493,6 +1494,44 @@ screen order, start-aligned ones first. End-aligned toolbars keep their indexes 
 
 
 
+  <a id="SmartDock_ToolBarBands_ReleasePane_" data-uid="SmartDock.ToolBarBands.ReleasePane*"></a>
+
+  <h3 id="SmartDock_ToolBarBands_ReleasePane_SmartDock_ToolBarEntry_" data-uid="SmartDock.ToolBarBands.ReleasePane(SmartDock.ToolBarEntry)">
+  ReleasePane(ToolBarEntry)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves a toolbar off a pane and onto the main window's top tray, the same way <a class="xref" href="SmartDock.ToolBarBands.html#SmartDock_ToolBarBands_ReleaseWindowEdge_SmartDock_ToolBarEntry_">ReleaseWindowEdge(ToolBarEntry)</a> does.
+A floating toolbar stays floating, and docking it back uses that tray. A toolbar with no pane is left as it is.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool ReleasePane(ToolBarEntry entry)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>entry</code> <a class="xref" href="SmartDock.ToolBarEntry.html">ToolBarEntry</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
   <a id="SmartDock_ToolBarBands_ReleaseWindowEdge_" data-uid="SmartDock.ToolBarBands.ReleaseWindowEdge*"></a>
 
   <h3 id="SmartDock_ToolBarBands_ReleaseWindowEdge_SmartDock_ToolBarEntry_" data-uid="SmartDock.ToolBarBands.ReleaseWindowEdge(SmartDock.ToolBarEntry)">
@@ -1773,6 +1812,45 @@ Returns false when the toolbar is already alone, is not floating, or the id is u
     <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
     <dd></dd>
     <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="SmartDock_ToolBarBands_Takes_" data-uid="SmartDock.ToolBarBands.Takes*"></a>
+
+  <h3 id="SmartDock_ToolBarBands_Takes_SmartDock_ToolBarPaneTargets_SmartDock_DockKind_" data-uid="SmartDock.ToolBarBands.Takes(SmartDock.ToolBarPaneTargets,SmartDock.DockKind)">
+  Takes(ToolBarPaneTargets, DockKind)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>True when <code class="paramref">targets</code> lets a toolbar dock in a pane of this kind.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool Takes(ToolBarPaneTargets targets, DockKind kind)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>targets</code> <a class="xref" href="SmartDock.ToolBarPaneTargets.html">ToolBarPaneTargets</a></dt>
+    <dd></dd>
+    <dt><code>kind</code> <a class="xref" href="SmartDock.DockKind.html">DockKind</a></dt>
     <dd></dd>
   </dl>
 

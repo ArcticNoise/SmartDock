@@ -338,7 +338,15 @@ A toolbar created from <a class="xref" href="SmartDock.DockManager.html#SmartDoc
 <code>PART_Close</code> hides the toolbar. <code>PART_Title</code> shows <a class="xref" href="SmartDock.DockToolBarCaption.html#SmartDock_DockToolBarCaption_Title">Title</a> and trims it when the window is narrow.
 A trimmed title gets a tooltip with the full text. A vertical float hides the title and keeps that tooltip,
 because the button column is too narrow for it. A custom toolbar name is not drawn here; it is the tooltip.
-The close button is 22 DIP on a horizontal caption. On a vertical one it is a 32/3 DIP box (about 10.7) and its glyph is two thirds of the template's size, so a narrow column keeps a drag area beside it.</p>
+The default <code>PART_Close</code> is a <a class="xref" href="SmartDock.DockToolBarClose.html">DockToolBarClose</a>. It is 22 DIP on a horizontal caption. On a vertical one it is a 32/3 DIP box (about 10.7) and its glyph is two thirds of the template's size, so a narrow column keeps a drag area beside it.
+A plain <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.controls.button">Button</a> as <code>PART_Close</code> gets the same sizes as local values.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="SmartDock.DockToolBarClose.html">DockToolBarClose</a></dt>
+      <dd><p>The close button on a floating toolbar's caption, the default <code>PART_Close</code>.
+<a class="xref" href="SmartDock.DockToolBarClose.html#SmartDock_DockToolBarClose_IsCompact">IsCompact</a> is true on a vertical float. The default style then makes it a 32/3 DIP box (about 10.7)
+with the glyph at two thirds of its font size, so a narrow column keeps a drag area beside it.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -350,6 +358,16 @@ The close button is 22 DIP on a horizontal caption. On a vertical one it is a 32
       <dt><a class="xref" href="SmartDock.DockToolBarDrop.html">DockToolBarDrop</a></dt>
       <dd><p>The line drawn while a toolbar is dragged over a band or an edge.
 The default template fills <code>Dock.Accent</code>. The control does not take the pointer.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="SmartDock.DockToolBarFloatFrame.html">DockToolBarFloatFrame</a></dt>
+      <dd><p>The frame of a floating toolbar window: the fill, the outline, and the resize strips.
+The caption and the buttons sit inside <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.controls.control.borderthickness">BorderThickness</a>, so the default 1,1,4,4 gives a 1 DIP line
+on the left and top and a 4 DIP resize strip on the right and bottom.
+Dragging <code>PART_RightEdge</code> resizes the width and dragging <code>PART_BottomEdge</code> resizes the height.
+A template without one of them has no resize on that side.
+The default template fills <code>Dock.Chrome</code> and draws the outline and the strips with <code>Dock.Border</code>.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -367,6 +385,13 @@ A <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.st
 Its setters bind against the item, which is the <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.frameworkelement.datacontext">DataContext</a>.
 The manager reads these values when the toolbar enters the source and again when they change.
 This element is not placed in the visual tree.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="SmartDock.DockToolBarOverflow.html">DockToolBarOverflow</a></dt>
+      <dd><p>The overflow chevron of a toolbar that wraps its buttons into rows or columns. It shows only when the band is too short.
+Without a <a class="xref" href="SmartDock.DockToolBarOverflow.html">DockToolBarOverflow</a> style it uses the chevron style of the toolbar's own template on a clear
+16 DIP button. An implicit <a class="xref" href="SmartDock.DockToolBarOverflow.html">DockToolBarOverflow</a> style replaces that.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -618,7 +643,8 @@ A window with a larger <a class="xref" href="SmartDock.ToolBarSite.html#SmartDoc
 <a class="xref" href="SmartDock.ToolBarSite.html#SmartDock_ToolBarSite_Cover">Cover</a> is the open auto-hide flyout that shows this pane, caption included, painted above the
 other panes of that window. A point inside it selects this pane even when a smaller pane underneath contains
 the point. <a class="xref" href="SmartDock.ToolBarSite.html#SmartDock_ToolBarSite_Bounds">Bounds</a> stays the pane's content, so the flyout's edges are where a docked pane's are.
-An empty cover is a pane that is not in a flyout.</p>
+An empty cover is a pane that is not in a flyout.
+<a class="xref" href="SmartDock.ToolBarSite.html#SmartDock_ToolBarSite_Closed">Closed</a> is a pane that takes no toolbars. It still hides what is under it, but a point over it is not a drop there.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -712,6 +738,11 @@ The first three match <a class="xref" href="SmartDock.PanelPlacement.html">Panel
     <dl class="jumplist">
       <dt><a class="xref" href="SmartDock.ToolBarEdge.html">ToolBarEdge</a></dt>
       <dd><p>Which edge of the dock hosts a toolbar band. A floating toolbar keeps the edge it left.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="SmartDock.ToolBarPaneTargets.html">ToolBarPaneTargets</a></dt>
+      <dd><p>Which panes a toolbar can dock in. The main window always takes toolbars. Not saved in the layout.</p>
 </dd>
     </dl>
 

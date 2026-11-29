@@ -2071,6 +2071,106 @@ and leaves the host collections alone.</p>
 
 
 
+  <h3 id="SmartDock_DockManager_ToolBarPaneTargetsProperty" data-uid="SmartDock.DockManager.ToolBarPaneTargetsProperty">
+  ToolBarPaneTargetsProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Which panes a toolbar can dock in. <a class="xref" href="SmartDock.ToolBarPaneTargets.html#SmartDock_ToolBarPaneTargets_All">All</a>, the default, takes document
+and tool panes. The main window always takes toolbars. A pane that takes none shows no drop band, and a drop
+over it floats unless the main window takes it. A toolbar on such a pane, from a loaded layout or from before
+the value changed, moves to the main window's top tray. Not saved in the layout.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty ToolBarPaneTargetsProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.dependencyproperty">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="SmartDock_DockManager_ToolBarStyleProperty" data-uid="SmartDock.DockManager.ToolBarStyleProperty">
+  ToolBarStyleProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Style for every toolbar that has no style of its own: declared toolbars, toolbars made from
+<a class="xref" href="SmartDock.DockManager.html#SmartDock_DockManager_ToolBarsSource">ToolBarsSource</a>, and toolbars the user creates with New Toolbar. A <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.frameworkelement.style">Style</a>
+set on a toolbar is kept. <a class="xref" href="SmartDock.DockManager.html#SmartDock_DockManager_ToolBarStyleSelector">ToolBarStyleSelector</a> wins when it returns a style.
+With both unset the implicit <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.controls.toolbar">ToolBar</a> style applies again. Not saved in the layout.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty ToolBarStyleProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.dependencyproperty">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="SmartDock_DockManager_ToolBarStyleSelectorProperty" data-uid="SmartDock.DockManager.ToolBarStyleSelectorProperty">
+  ToolBarStyleSelectorProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Chooses a toolbar style per toolbar. The item is the source view model, or the <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.controls.toolbar">ToolBar</a>
+itself when there is none. A null result falls through to <a class="xref" href="SmartDock.DockManager.html#SmartDock_DockManager_ToolBarStyle">ToolBarStyle</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty ToolBarStyleSelectorProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.dependencyproperty">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
   <h3 id="SmartDock_DockManager_ToolBarTemplateProperty" data-uid="SmartDock.DockManager.ToolBarTemplateProperty">
   ToolBarTemplateProperty
   
@@ -3035,6 +3135,109 @@ and leaves the host collections alone.</p>
   <h4 class="section">Property Value</h4>
   <dl class="parameters">
     <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="SmartDock_DockManager_ToolBarPaneTargets_" data-uid="SmartDock.DockManager.ToolBarPaneTargets*"></a>
+
+  <h3 id="SmartDock_DockManager_ToolBarPaneTargets" data-uid="SmartDock.DockManager.ToolBarPaneTargets">
+  ToolBarPaneTargets
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Which panes a toolbar can dock in. <a class="xref" href="SmartDock.ToolBarPaneTargets.html#SmartDock_ToolBarPaneTargets_All">All</a>, the default, takes document
+and tool panes. The main window always takes toolbars. A pane that takes none shows no drop band, and a drop
+over it floats unless the main window takes it. A toolbar on such a pane, from a loaded layout or from before
+the value changed, moves to the main window's top tray. Not saved in the layout.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ToolBarPaneTargets ToolBarPaneTargets { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="SmartDock.ToolBarPaneTargets.html">ToolBarPaneTargets</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="SmartDock_DockManager_ToolBarStyle_" data-uid="SmartDock.DockManager.ToolBarStyle*"></a>
+
+  <h3 id="SmartDock_DockManager_ToolBarStyle" data-uid="SmartDock.DockManager.ToolBarStyle">
+  ToolBarStyle
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Style for every toolbar that has no style of its own: declared toolbars, toolbars made from
+<a class="xref" href="SmartDock.DockManager.html#SmartDock_DockManager_ToolBarsSource">ToolBarsSource</a>, and toolbars the user creates with New Toolbar. A <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.frameworkelement.style">Style</a>
+set on a toolbar is kept. <a class="xref" href="SmartDock.DockManager.html#SmartDock_DockManager_ToolBarStyleSelector">ToolBarStyleSelector</a> wins when it returns a style.
+With both unset the implicit <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.controls.toolbar">ToolBar</a> style applies again. Not saved in the layout.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Style? ToolBarStyle { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.style">Style</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="SmartDock_DockManager_ToolBarStyleSelector_" data-uid="SmartDock.DockManager.ToolBarStyleSelector*"></a>
+
+  <h3 id="SmartDock_DockManager_ToolBarStyleSelector" data-uid="SmartDock.DockManager.ToolBarStyleSelector">
+  ToolBarStyleSelector
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Chooses a toolbar style per toolbar. The item is the source view model, or the <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.controls.toolbar">ToolBar</a>
+itself when there is none. A null result falls through to <a class="xref" href="SmartDock.DockManager.html#SmartDock_DockManager_ToolBarStyle">ToolBarStyle</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StyleSelector? ToolBarStyleSelector { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.controls.styleselector">StyleSelector</a></dt>
     <dd></dd>
   </dl>
 
@@ -4078,7 +4281,8 @@ A change raises <a class="xref" href="SmartDock.DockManager.html#SmartDock_DockM
   
   </h3>
 
-  <div class="markdown level1 summary"><p>Closes an open auto-hide flyout when the press is outside it.</p>
+  <div class="markdown level1 summary"><p>Closes an open auto-hide flyout when the press is outside it. A left press on a toolbar grip
+keeps it open for the drag; <span class="xref">SmartDock.DockManager.ToolBarDragEnded(System.String)</span> closes it unless the toolbar landed in it.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 

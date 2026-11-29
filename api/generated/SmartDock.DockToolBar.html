@@ -257,6 +257,39 @@ Reset on the customize menu restores this value and the rest of the declared pla
 
 
 
+  <h3 id="SmartDock_DockToolBar_CanFloatProperty" data-uid="SmartDock.DockToolBar.CanFloatProperty">
+  CanFloatProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Identifies the CanFloat attached property. False keeps the toolbar docked: a drag can move it within its
+tray, but not out of it, into another tray, or into a float. A toolbar that is already floating can still
+be docked back, and then stays docked. The default is true.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty CanFloatProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.dependencyproperty">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
   <h3 id="SmartDock_DockToolBar_EdgeProperty" data-uid="SmartDock.DockToolBar.EdgeProperty">
   EdgeProperty
   
@@ -639,6 +672,43 @@ uses the main window's top tray instead. Applied only while the toolbar has no p
   <h4 class="section">Returns</h4>
   <dl class="parameters">
     <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="SmartDock_DockToolBar_GetCanFloat_" data-uid="SmartDock.DockToolBar.GetCanFloat*"></a>
+
+  <h3 id="SmartDock_DockToolBar_GetCanFloat_System_Windows_DependencyObject_" data-uid="SmartDock.DockToolBar.GetCanFloat(System.Windows.DependencyObject)">
+  GetCanFloat(DependencyObject)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets whether the toolbar on <code class="paramref">element</code> can leave its tray or float.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool GetCanFloat(DependencyObject element)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>element</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.dependencyobject">DependencyObject</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
     <dd></dd>
   </dl>
 
@@ -1073,6 +1143,40 @@ uses the main window's top tray instead. Applied only while the toolbar has no p
     <dt><code>element</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.dependencyobject">DependencyObject</a></dt>
     <dd></dd>
     <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="SmartDock_DockToolBar_SetCanFloat_" data-uid="SmartDock.DockToolBar.SetCanFloat*"></a>
+
+  <h3 id="SmartDock_DockToolBar_SetCanFloat_System_Windows_DependencyObject_System_Boolean_" data-uid="SmartDock.DockToolBar.SetCanFloat(System.Windows.DependencyObject,System.Boolean)">
+  SetCanFloat(DependencyObject, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets whether the toolbar on <code class="paramref">element</code> can leave its tray or float.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void SetCanFloat(DependencyObject element, bool value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>element</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.dependencyobject">DependencyObject</a></dt>
+    <dd></dd>
+    <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
     <dd></dd>
   </dl>
 

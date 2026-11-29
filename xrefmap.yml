@@ -3634,6 +3634,60 @@ references:
   commentId: F:SmartDock.DockManager.ToolBarMoveItemsInSourceProperty
   fullName: SmartDock.DockManager.ToolBarMoveItemsInSourceProperty
   nameWithType: DockManager.ToolBarMoveItemsInSourceProperty
+- uid: SmartDock.DockManager.ToolBarPaneTargets
+  name: ToolBarPaneTargets
+  href: api/generated/SmartDock.DockManager.html#SmartDock_DockManager_ToolBarPaneTargets
+  commentId: P:SmartDock.DockManager.ToolBarPaneTargets
+  fullName: SmartDock.DockManager.ToolBarPaneTargets
+  nameWithType: DockManager.ToolBarPaneTargets
+- uid: SmartDock.DockManager.ToolBarPaneTargets*
+  name: ToolBarPaneTargets
+  href: api/generated/SmartDock.DockManager.html#SmartDock_DockManager_ToolBarPaneTargets_
+  commentId: Overload:SmartDock.DockManager.ToolBarPaneTargets
+  fullName: SmartDock.DockManager.ToolBarPaneTargets
+  nameWithType: DockManager.ToolBarPaneTargets
+- uid: SmartDock.DockManager.ToolBarPaneTargetsProperty
+  name: ToolBarPaneTargetsProperty
+  href: api/generated/SmartDock.DockManager.html#SmartDock_DockManager_ToolBarPaneTargetsProperty
+  commentId: F:SmartDock.DockManager.ToolBarPaneTargetsProperty
+  fullName: SmartDock.DockManager.ToolBarPaneTargetsProperty
+  nameWithType: DockManager.ToolBarPaneTargetsProperty
+- uid: SmartDock.DockManager.ToolBarStyle
+  name: ToolBarStyle
+  href: api/generated/SmartDock.DockManager.html#SmartDock_DockManager_ToolBarStyle
+  commentId: P:SmartDock.DockManager.ToolBarStyle
+  fullName: SmartDock.DockManager.ToolBarStyle
+  nameWithType: DockManager.ToolBarStyle
+- uid: SmartDock.DockManager.ToolBarStyle*
+  name: ToolBarStyle
+  href: api/generated/SmartDock.DockManager.html#SmartDock_DockManager_ToolBarStyle_
+  commentId: Overload:SmartDock.DockManager.ToolBarStyle
+  fullName: SmartDock.DockManager.ToolBarStyle
+  nameWithType: DockManager.ToolBarStyle
+- uid: SmartDock.DockManager.ToolBarStyleProperty
+  name: ToolBarStyleProperty
+  href: api/generated/SmartDock.DockManager.html#SmartDock_DockManager_ToolBarStyleProperty
+  commentId: F:SmartDock.DockManager.ToolBarStyleProperty
+  fullName: SmartDock.DockManager.ToolBarStyleProperty
+  nameWithType: DockManager.ToolBarStyleProperty
+- uid: SmartDock.DockManager.ToolBarStyleSelector
+  name: ToolBarStyleSelector
+  href: api/generated/SmartDock.DockManager.html#SmartDock_DockManager_ToolBarStyleSelector
+  commentId: P:SmartDock.DockManager.ToolBarStyleSelector
+  fullName: SmartDock.DockManager.ToolBarStyleSelector
+  nameWithType: DockManager.ToolBarStyleSelector
+- uid: SmartDock.DockManager.ToolBarStyleSelector*
+  name: ToolBarStyleSelector
+  href: api/generated/SmartDock.DockManager.html#SmartDock_DockManager_ToolBarStyleSelector_
+  commentId: Overload:SmartDock.DockManager.ToolBarStyleSelector
+  fullName: SmartDock.DockManager.ToolBarStyleSelector
+  nameWithType: DockManager.ToolBarStyleSelector
+- uid: SmartDock.DockManager.ToolBarStyleSelectorProperty
+  name: ToolBarStyleSelectorProperty
+  href: api/generated/SmartDock.DockManager.html#SmartDock_DockManager_ToolBarStyleSelectorProperty
+  commentId: F:SmartDock.DockManager.ToolBarStyleSelectorProperty
+  fullName: SmartDock.DockManager.ToolBarStyleSelectorProperty
+  nameWithType: DockManager.ToolBarStyleSelectorProperty
 - uid: SmartDock.DockManager.ToolBarTemplate
   name: ToolBarTemplate
   href: api/generated/SmartDock.DockManager.html#SmartDock_DockManager_ToolBarTemplate
@@ -5782,6 +5836,12 @@ references:
   commentId: F:SmartDock.DockToolBar.BandProperty
   fullName: SmartDock.DockToolBar.BandProperty
   nameWithType: DockToolBar.BandProperty
+- uid: SmartDock.DockToolBar.CanFloatProperty
+  name: CanFloatProperty
+  href: api/generated/SmartDock.DockToolBar.html#SmartDock_DockToolBar_CanFloatProperty
+  commentId: F:SmartDock.DockToolBar.CanFloatProperty
+  fullName: SmartDock.DockToolBar.CanFloatProperty
+  nameWithType: DockToolBar.CanFloatProperty
 - uid: SmartDock.DockToolBar.EdgeProperty
   name: EdgeProperty
   href: api/generated/SmartDock.DockToolBar.html#SmartDock_DockToolBar_EdgeProperty
@@ -5824,6 +5884,18 @@ references:
   commentId: Overload:SmartDock.DockToolBar.GetBandIndex
   fullName: SmartDock.DockToolBar.GetBandIndex
   nameWithType: DockToolBar.GetBandIndex
+- uid: SmartDock.DockToolBar.GetCanFloat(System.Windows.DependencyObject)
+  name: GetCanFloat(DependencyObject)
+  href: api/generated/SmartDock.DockToolBar.html#SmartDock_DockToolBar_GetCanFloat_System_Windows_DependencyObject_
+  commentId: M:SmartDock.DockToolBar.GetCanFloat(System.Windows.DependencyObject)
+  fullName: SmartDock.DockToolBar.GetCanFloat(System.Windows.DependencyObject)
+  nameWithType: DockToolBar.GetCanFloat(DependencyObject)
+- uid: SmartDock.DockToolBar.GetCanFloat*
+  name: GetCanFloat
+  href: api/generated/SmartDock.DockToolBar.html#SmartDock_DockToolBar_GetCanFloat_
+  commentId: Overload:SmartDock.DockToolBar.GetCanFloat
+  fullName: SmartDock.DockToolBar.GetCanFloat
+  nameWithType: DockToolBar.GetCanFloat
 - uid: SmartDock.DockToolBar.GetEdge(System.Windows.DependencyObject)
   name: GetEdge(DependencyObject)
   href: api/generated/SmartDock.DockToolBar.html#SmartDock_DockToolBar_GetEdge_System_Windows_DependencyObject_
@@ -6010,6 +6082,21 @@ references:
   commentId: Overload:SmartDock.DockToolBar.SetBandIndex
   fullName: SmartDock.DockToolBar.SetBandIndex
   nameWithType: DockToolBar.SetBandIndex
+- uid: SmartDock.DockToolBar.SetCanFloat(System.Windows.DependencyObject,System.Boolean)
+  name: SetCanFloat(DependencyObject, bool)
+  href: api/generated/SmartDock.DockToolBar.html#SmartDock_DockToolBar_SetCanFloat_System_Windows_DependencyObject_System_Boolean_
+  commentId: M:SmartDock.DockToolBar.SetCanFloat(System.Windows.DependencyObject,System.Boolean)
+  name.vb: SetCanFloat(DependencyObject, Boolean)
+  fullName: SmartDock.DockToolBar.SetCanFloat(System.Windows.DependencyObject, bool)
+  fullName.vb: SmartDock.DockToolBar.SetCanFloat(System.Windows.DependencyObject, Boolean)
+  nameWithType: DockToolBar.SetCanFloat(DependencyObject, bool)
+  nameWithType.vb: DockToolBar.SetCanFloat(DependencyObject, Boolean)
+- uid: SmartDock.DockToolBar.SetCanFloat*
+  name: SetCanFloat
+  href: api/generated/SmartDock.DockToolBar.html#SmartDock_DockToolBar_SetCanFloat_
+  commentId: Overload:SmartDock.DockToolBar.SetCanFloat
+  fullName: SmartDock.DockToolBar.SetCanFloat
+  nameWithType: DockToolBar.SetCanFloat
 - uid: SmartDock.DockToolBar.SetEdge(System.Windows.DependencyObject,SmartDock.ToolBarEdge)
   name: SetEdge(DependencyObject, ToolBarEdge)
   href: api/generated/SmartDock.DockToolBar.html#SmartDock_DockToolBar_SetEdge_System_Windows_DependencyObject_SmartDock_ToolBarEdge_
@@ -6220,6 +6307,48 @@ references:
   commentId: F:SmartDock.DockToolBarCaption.TitleProperty
   fullName: SmartDock.DockToolBarCaption.TitleProperty
   nameWithType: DockToolBarCaption.TitleProperty
+- uid: SmartDock.DockToolBarClose
+  name: DockToolBarClose
+  href: api/generated/SmartDock.DockToolBarClose.html
+  commentId: T:SmartDock.DockToolBarClose
+  fullName: SmartDock.DockToolBarClose
+  nameWithType: DockToolBarClose
+- uid: SmartDock.DockToolBarClose.#ctor
+  name: DockToolBarClose()
+  href: api/generated/SmartDock.DockToolBarClose.html#SmartDock_DockToolBarClose__ctor
+  commentId: M:SmartDock.DockToolBarClose.#ctor
+  name.vb: New()
+  fullName: SmartDock.DockToolBarClose.DockToolBarClose()
+  fullName.vb: SmartDock.DockToolBarClose.New()
+  nameWithType: DockToolBarClose.DockToolBarClose()
+  nameWithType.vb: DockToolBarClose.New()
+- uid: SmartDock.DockToolBarClose.#ctor*
+  name: DockToolBarClose
+  href: api/generated/SmartDock.DockToolBarClose.html#SmartDock_DockToolBarClose__ctor_
+  commentId: Overload:SmartDock.DockToolBarClose.#ctor
+  name.vb: New
+  fullName: SmartDock.DockToolBarClose.DockToolBarClose
+  fullName.vb: SmartDock.DockToolBarClose.New
+  nameWithType: DockToolBarClose.DockToolBarClose
+  nameWithType.vb: DockToolBarClose.New
+- uid: SmartDock.DockToolBarClose.IsCompact
+  name: IsCompact
+  href: api/generated/SmartDock.DockToolBarClose.html#SmartDock_DockToolBarClose_IsCompact
+  commentId: P:SmartDock.DockToolBarClose.IsCompact
+  fullName: SmartDock.DockToolBarClose.IsCompact
+  nameWithType: DockToolBarClose.IsCompact
+- uid: SmartDock.DockToolBarClose.IsCompact*
+  name: IsCompact
+  href: api/generated/SmartDock.DockToolBarClose.html#SmartDock_DockToolBarClose_IsCompact_
+  commentId: Overload:SmartDock.DockToolBarClose.IsCompact
+  fullName: SmartDock.DockToolBarClose.IsCompact
+  nameWithType: DockToolBarClose.IsCompact
+- uid: SmartDock.DockToolBarClose.IsCompactProperty
+  name: IsCompactProperty
+  href: api/generated/SmartDock.DockToolBarClose.html#SmartDock_DockToolBarClose_IsCompactProperty
+  commentId: F:SmartDock.DockToolBarClose.IsCompactProperty
+  fullName: SmartDock.DockToolBarClose.IsCompactProperty
+  nameWithType: DockToolBarClose.IsCompactProperty
 - uid: SmartDock.DockToolBarCustomize
   name: DockToolBarCustomize
   href: api/generated/SmartDock.DockToolBarCustomize.html
@@ -6268,6 +6397,54 @@ references:
   fullName.vb: SmartDock.DockToolBarDrop.New
   nameWithType: DockToolBarDrop.DockToolBarDrop
   nameWithType.vb: DockToolBarDrop.New
+- uid: SmartDock.DockToolBarFloatFrame
+  name: DockToolBarFloatFrame
+  href: api/generated/SmartDock.DockToolBarFloatFrame.html
+  commentId: T:SmartDock.DockToolBarFloatFrame
+  fullName: SmartDock.DockToolBarFloatFrame
+  nameWithType: DockToolBarFloatFrame
+- uid: SmartDock.DockToolBarFloatFrame.#ctor
+  name: DockToolBarFloatFrame()
+  href: api/generated/SmartDock.DockToolBarFloatFrame.html#SmartDock_DockToolBarFloatFrame__ctor
+  commentId: M:SmartDock.DockToolBarFloatFrame.#ctor
+  name.vb: New()
+  fullName: SmartDock.DockToolBarFloatFrame.DockToolBarFloatFrame()
+  fullName.vb: SmartDock.DockToolBarFloatFrame.New()
+  nameWithType: DockToolBarFloatFrame.DockToolBarFloatFrame()
+  nameWithType.vb: DockToolBarFloatFrame.New()
+- uid: SmartDock.DockToolBarFloatFrame.#ctor*
+  name: DockToolBarFloatFrame
+  href: api/generated/SmartDock.DockToolBarFloatFrame.html#SmartDock_DockToolBarFloatFrame__ctor_
+  commentId: Overload:SmartDock.DockToolBarFloatFrame.#ctor
+  name.vb: New
+  fullName: SmartDock.DockToolBarFloatFrame.DockToolBarFloatFrame
+  fullName.vb: SmartDock.DockToolBarFloatFrame.New
+  nameWithType: DockToolBarFloatFrame.DockToolBarFloatFrame
+  nameWithType.vb: DockToolBarFloatFrame.New
+- uid: SmartDock.DockToolBarFloatFrame.OnApplyTemplate
+  name: OnApplyTemplate()
+  href: api/generated/SmartDock.DockToolBarFloatFrame.html#SmartDock_DockToolBarFloatFrame_OnApplyTemplate
+  commentId: M:SmartDock.DockToolBarFloatFrame.OnApplyTemplate
+  fullName: SmartDock.DockToolBarFloatFrame.OnApplyTemplate()
+  nameWithType: DockToolBarFloatFrame.OnApplyTemplate()
+- uid: SmartDock.DockToolBarFloatFrame.OnApplyTemplate*
+  name: OnApplyTemplate
+  href: api/generated/SmartDock.DockToolBarFloatFrame.html#SmartDock_DockToolBarFloatFrame_OnApplyTemplate_
+  commentId: Overload:SmartDock.DockToolBarFloatFrame.OnApplyTemplate
+  fullName: SmartDock.DockToolBarFloatFrame.OnApplyTemplate
+  nameWithType: DockToolBarFloatFrame.OnApplyTemplate
+- uid: SmartDock.DockToolBarFloatFrame.OnPropertyChanged(System.Windows.DependencyPropertyChangedEventArgs)
+  name: OnPropertyChanged(DependencyPropertyChangedEventArgs)
+  href: api/generated/SmartDock.DockToolBarFloatFrame.html#SmartDock_DockToolBarFloatFrame_OnPropertyChanged_System_Windows_DependencyPropertyChangedEventArgs_
+  commentId: M:SmartDock.DockToolBarFloatFrame.OnPropertyChanged(System.Windows.DependencyPropertyChangedEventArgs)
+  fullName: SmartDock.DockToolBarFloatFrame.OnPropertyChanged(System.Windows.DependencyPropertyChangedEventArgs)
+  nameWithType: DockToolBarFloatFrame.OnPropertyChanged(DependencyPropertyChangedEventArgs)
+- uid: SmartDock.DockToolBarFloatFrame.OnPropertyChanged*
+  name: OnPropertyChanged
+  href: api/generated/SmartDock.DockToolBarFloatFrame.html#SmartDock_DockToolBarFloatFrame_OnPropertyChanged_
+  commentId: Overload:SmartDock.DockToolBarFloatFrame.OnPropertyChanged
+  fullName: SmartDock.DockToolBarFloatFrame.OnPropertyChanged
+  nameWithType: DockToolBarFloatFrame.OnPropertyChanged
 - uid: SmartDock.DockToolBarGrip
   name: DockToolBarGrip
   href: api/generated/SmartDock.DockToolBarGrip.html
@@ -6388,6 +6565,24 @@ references:
   commentId: F:SmartDock.DockToolBarItem.BandProperty
   fullName: SmartDock.DockToolBarItem.BandProperty
   nameWithType: DockToolBarItem.BandProperty
+- uid: SmartDock.DockToolBarItem.CanFloat
+  name: CanFloat
+  href: api/generated/SmartDock.DockToolBarItem.html#SmartDock_DockToolBarItem_CanFloat
+  commentId: P:SmartDock.DockToolBarItem.CanFloat
+  fullName: SmartDock.DockToolBarItem.CanFloat
+  nameWithType: DockToolBarItem.CanFloat
+- uid: SmartDock.DockToolBarItem.CanFloat*
+  name: CanFloat
+  href: api/generated/SmartDock.DockToolBarItem.html#SmartDock_DockToolBarItem_CanFloat_
+  commentId: Overload:SmartDock.DockToolBarItem.CanFloat
+  fullName: SmartDock.DockToolBarItem.CanFloat
+  nameWithType: DockToolBarItem.CanFloat
+- uid: SmartDock.DockToolBarItem.CanFloatProperty
+  name: CanFloatProperty
+  href: api/generated/SmartDock.DockToolBarItem.html#SmartDock_DockToolBarItem_CanFloatProperty
+  commentId: F:SmartDock.DockToolBarItem.CanFloatProperty
+  fullName: SmartDock.DockToolBarItem.CanFloatProperty
+  nameWithType: DockToolBarItem.CanFloatProperty
 - uid: SmartDock.DockToolBarItem.Edge
   name: Edge
   href: api/generated/SmartDock.DockToolBarItem.html#SmartDock_DockToolBarItem_Edge
@@ -6532,6 +6727,30 @@ references:
   commentId: F:SmartDock.DockToolBarItem.TitleProperty
   fullName: SmartDock.DockToolBarItem.TitleProperty
   nameWithType: DockToolBarItem.TitleProperty
+- uid: SmartDock.DockToolBarOverflow
+  name: DockToolBarOverflow
+  href: api/generated/SmartDock.DockToolBarOverflow.html
+  commentId: T:SmartDock.DockToolBarOverflow
+  fullName: SmartDock.DockToolBarOverflow
+  nameWithType: DockToolBarOverflow
+- uid: SmartDock.DockToolBarOverflow.#ctor
+  name: DockToolBarOverflow()
+  href: api/generated/SmartDock.DockToolBarOverflow.html#SmartDock_DockToolBarOverflow__ctor
+  commentId: M:SmartDock.DockToolBarOverflow.#ctor
+  name.vb: New()
+  fullName: SmartDock.DockToolBarOverflow.DockToolBarOverflow()
+  fullName.vb: SmartDock.DockToolBarOverflow.New()
+  nameWithType: DockToolBarOverflow.DockToolBarOverflow()
+  nameWithType.vb: DockToolBarOverflow.New()
+- uid: SmartDock.DockToolBarOverflow.#ctor*
+  name: DockToolBarOverflow
+  href: api/generated/SmartDock.DockToolBarOverflow.html#SmartDock_DockToolBarOverflow__ctor_
+  commentId: Overload:SmartDock.DockToolBarOverflow.#ctor
+  name.vb: New
+  fullName: SmartDock.DockToolBarOverflow.DockToolBarOverflow
+  fullName.vb: SmartDock.DockToolBarOverflow.New
+  nameWithType: DockToolBarOverflow.DockToolBarOverflow
+  nameWithType.vb: DockToolBarOverflow.New
 - uid: SmartDock.DockToolBarTray
   name: DockToolBarTray
   href: api/generated/SmartDock.DockToolBarTray.html
@@ -9454,6 +9673,18 @@ references:
   commentId: Overload:SmartDock.ToolBarBands.Place
   fullName: SmartDock.ToolBarBands.Place
   nameWithType: ToolBarBands.Place
+- uid: SmartDock.ToolBarBands.ReleasePane(SmartDock.ToolBarEntry)
+  name: ReleasePane(ToolBarEntry)
+  href: api/generated/SmartDock.ToolBarBands.html#SmartDock_ToolBarBands_ReleasePane_SmartDock_ToolBarEntry_
+  commentId: M:SmartDock.ToolBarBands.ReleasePane(SmartDock.ToolBarEntry)
+  fullName: SmartDock.ToolBarBands.ReleasePane(SmartDock.ToolBarEntry)
+  nameWithType: ToolBarBands.ReleasePane(ToolBarEntry)
+- uid: SmartDock.ToolBarBands.ReleasePane*
+  name: ReleasePane
+  href: api/generated/SmartDock.ToolBarBands.html#SmartDock_ToolBarBands_ReleasePane_
+  commentId: Overload:SmartDock.ToolBarBands.ReleasePane
+  fullName: SmartDock.ToolBarBands.ReleasePane
+  nameWithType: ToolBarBands.ReleasePane
 - uid: SmartDock.ToolBarBands.ReleaseWindowEdge(SmartDock.ToolBarEntry)
   name: ReleaseWindowEdge(ToolBarEntry)
   href: api/generated/SmartDock.ToolBarBands.html#SmartDock_ToolBarBands_ReleaseWindowEdge_SmartDock_ToolBarEntry_
@@ -9556,6 +9787,18 @@ references:
   commentId: Overload:SmartDock.ToolBarBands.Split
   fullName: SmartDock.ToolBarBands.Split
   nameWithType: ToolBarBands.Split
+- uid: SmartDock.ToolBarBands.Takes(SmartDock.ToolBarPaneTargets,SmartDock.DockKind)
+  name: Takes(ToolBarPaneTargets, DockKind)
+  href: api/generated/SmartDock.ToolBarBands.html#SmartDock_ToolBarBands_Takes_SmartDock_ToolBarPaneTargets_SmartDock_DockKind_
+  commentId: M:SmartDock.ToolBarBands.Takes(SmartDock.ToolBarPaneTargets,SmartDock.DockKind)
+  fullName: SmartDock.ToolBarBands.Takes(SmartDock.ToolBarPaneTargets, SmartDock.DockKind)
+  nameWithType: ToolBarBands.Takes(ToolBarPaneTargets, DockKind)
+- uid: SmartDock.ToolBarBands.Takes*
+  name: Takes
+  href: api/generated/SmartDock.ToolBarBands.html#SmartDock_ToolBarBands_Takes_
+  commentId: Overload:SmartDock.ToolBarBands.Takes
+  fullName: SmartDock.ToolBarBands.Takes
+  nameWithType: ToolBarBands.Takes
 - uid: SmartDock.ToolBarBands.TargetBand
   name: TargetBand
   href: api/generated/SmartDock.ToolBarBands.html#SmartDock_ToolBarBands_TargetBand
@@ -11596,21 +11839,45 @@ references:
   commentId: Overload:SmartDock.ToolBarPackItem.Size
   fullName: SmartDock.ToolBarPackItem.Size
   nameWithType: ToolBarPackItem.Size
+- uid: SmartDock.ToolBarPaneTargets
+  name: ToolBarPaneTargets
+  href: api/generated/SmartDock.ToolBarPaneTargets.html
+  commentId: T:SmartDock.ToolBarPaneTargets
+  fullName: SmartDock.ToolBarPaneTargets
+  nameWithType: ToolBarPaneTargets
+- uid: SmartDock.ToolBarPaneTargets.All
+  name: All
+  href: api/generated/SmartDock.ToolBarPaneTargets.html#SmartDock_ToolBarPaneTargets_All
+  commentId: F:SmartDock.ToolBarPaneTargets.All
+  fullName: SmartDock.ToolBarPaneTargets.All
+  nameWithType: ToolBarPaneTargets.All
+- uid: SmartDock.ToolBarPaneTargets.Documents
+  name: Documents
+  href: api/generated/SmartDock.ToolBarPaneTargets.html#SmartDock_ToolBarPaneTargets_Documents
+  commentId: F:SmartDock.ToolBarPaneTargets.Documents
+  fullName: SmartDock.ToolBarPaneTargets.Documents
+  nameWithType: ToolBarPaneTargets.Documents
+- uid: SmartDock.ToolBarPaneTargets.Tools
+  name: Tools
+  href: api/generated/SmartDock.ToolBarPaneTargets.html#SmartDock_ToolBarPaneTargets_Tools
+  commentId: F:SmartDock.ToolBarPaneTargets.Tools
+  fullName: SmartDock.ToolBarPaneTargets.Tools
+  nameWithType: ToolBarPaneTargets.Tools
 - uid: SmartDock.ToolBarSite
   name: ToolBarSite
   href: api/generated/SmartDock.ToolBarSite.html
   commentId: T:SmartDock.ToolBarSite
   fullName: SmartDock.ToolBarSite
   nameWithType: ToolBarSite
-- uid: SmartDock.ToolBarSite.#ctor(System.String,System.String,SmartDock.DockRect,System.Int32,System.String,SmartDock.DockRect)
-  name: ToolBarSite(string, string, DockRect, int, string, DockRect)
-  href: api/generated/SmartDock.ToolBarSite.html#SmartDock_ToolBarSite__ctor_System_String_System_String_SmartDock_DockRect_System_Int32_System_String_SmartDock_DockRect_
-  commentId: M:SmartDock.ToolBarSite.#ctor(System.String,System.String,SmartDock.DockRect,System.Int32,System.String,SmartDock.DockRect)
-  name.vb: New(String, String, DockRect, Integer, String, DockRect)
-  fullName: SmartDock.ToolBarSite.ToolBarSite(string, string, SmartDock.DockRect, int, string, SmartDock.DockRect)
-  fullName.vb: SmartDock.ToolBarSite.New(String, String, SmartDock.DockRect, Integer, String, SmartDock.DockRect)
-  nameWithType: ToolBarSite.ToolBarSite(string, string, DockRect, int, string, DockRect)
-  nameWithType.vb: ToolBarSite.New(String, String, DockRect, Integer, String, DockRect)
+- uid: SmartDock.ToolBarSite.#ctor(System.String,System.String,SmartDock.DockRect,System.Int32,System.String,SmartDock.DockRect,System.Boolean)
+  name: ToolBarSite(string, string, DockRect, int, string, DockRect, bool)
+  href: api/generated/SmartDock.ToolBarSite.html#SmartDock_ToolBarSite__ctor_System_String_System_String_SmartDock_DockRect_System_Int32_System_String_SmartDock_DockRect_System_Boolean_
+  commentId: M:SmartDock.ToolBarSite.#ctor(System.String,System.String,SmartDock.DockRect,System.Int32,System.String,SmartDock.DockRect,System.Boolean)
+  name.vb: New(String, String, DockRect, Integer, String, DockRect, Boolean)
+  fullName: SmartDock.ToolBarSite.ToolBarSite(string, string, SmartDock.DockRect, int, string, SmartDock.DockRect, bool)
+  fullName.vb: SmartDock.ToolBarSite.New(String, String, SmartDock.DockRect, Integer, String, SmartDock.DockRect, Boolean)
+  nameWithType: ToolBarSite.ToolBarSite(string, string, DockRect, int, string, DockRect, bool)
+  nameWithType.vb: ToolBarSite.New(String, String, DockRect, Integer, String, DockRect, Boolean)
 - uid: SmartDock.ToolBarSite.#ctor*
   name: ToolBarSite
   href: api/generated/SmartDock.ToolBarSite.html#SmartDock_ToolBarSite__ctor_
@@ -11632,6 +11899,18 @@ references:
   commentId: Overload:SmartDock.ToolBarSite.Bounds
   fullName: SmartDock.ToolBarSite.Bounds
   nameWithType: ToolBarSite.Bounds
+- uid: SmartDock.ToolBarSite.Closed
+  name: Closed
+  href: api/generated/SmartDock.ToolBarSite.html#SmartDock_ToolBarSite_Closed
+  commentId: P:SmartDock.ToolBarSite.Closed
+  fullName: SmartDock.ToolBarSite.Closed
+  nameWithType: ToolBarSite.Closed
+- uid: SmartDock.ToolBarSite.Closed*
+  name: Closed
+  href: api/generated/SmartDock.ToolBarSite.html#SmartDock_ToolBarSite_Closed_
+  commentId: Overload:SmartDock.ToolBarSite.Closed
+  fullName: SmartDock.ToolBarSite.Closed
+  nameWithType: ToolBarSite.Closed
 - uid: SmartDock.ToolBarSite.Cover
   name: Cover
   href: api/generated/SmartDock.ToolBarSite.html#SmartDock_ToolBarSite_Cover
@@ -11644,15 +11923,15 @@ references:
   commentId: Overload:SmartDock.ToolBarSite.Cover
   fullName: SmartDock.ToolBarSite.Cover
   nameWithType: ToolBarSite.Cover
-- uid: SmartDock.ToolBarSite.Deconstruct(System.String@,System.String@,SmartDock.DockRect@,System.Int32@,System.String@,SmartDock.DockRect@)
-  name: Deconstruct(out string, out string, out DockRect, out int, out string, out DockRect)
-  href: api/generated/SmartDock.ToolBarSite.html#SmartDock_ToolBarSite_Deconstruct_System_String__System_String__SmartDock_DockRect__System_Int32__System_String__SmartDock_DockRect__
-  commentId: M:SmartDock.ToolBarSite.Deconstruct(System.String@,System.String@,SmartDock.DockRect@,System.Int32@,System.String@,SmartDock.DockRect@)
-  name.vb: Deconstruct(String, String, DockRect, Integer, String, DockRect)
-  fullName: SmartDock.ToolBarSite.Deconstruct(out string, out string, out SmartDock.DockRect, out int, out string, out SmartDock.DockRect)
-  fullName.vb: SmartDock.ToolBarSite.Deconstruct(String, String, SmartDock.DockRect, Integer, String, SmartDock.DockRect)
-  nameWithType: ToolBarSite.Deconstruct(out string, out string, out DockRect, out int, out string, out DockRect)
-  nameWithType.vb: ToolBarSite.Deconstruct(String, String, DockRect, Integer, String, DockRect)
+- uid: SmartDock.ToolBarSite.Deconstruct(System.String@,System.String@,SmartDock.DockRect@,System.Int32@,System.String@,SmartDock.DockRect@,System.Boolean@)
+  name: Deconstruct(out string, out string, out DockRect, out int, out string, out DockRect, out bool)
+  href: api/generated/SmartDock.ToolBarSite.html#SmartDock_ToolBarSite_Deconstruct_System_String__System_String__SmartDock_DockRect__System_Int32__System_String__SmartDock_DockRect__System_Boolean__
+  commentId: M:SmartDock.ToolBarSite.Deconstruct(System.String@,System.String@,SmartDock.DockRect@,System.Int32@,System.String@,SmartDock.DockRect@,System.Boolean@)
+  name.vb: Deconstruct(String, String, DockRect, Integer, String, DockRect, Boolean)
+  fullName: SmartDock.ToolBarSite.Deconstruct(out string, out string, out SmartDock.DockRect, out int, out string, out SmartDock.DockRect, out bool)
+  fullName.vb: SmartDock.ToolBarSite.Deconstruct(String, String, SmartDock.DockRect, Integer, String, SmartDock.DockRect, Boolean)
+  nameWithType: ToolBarSite.Deconstruct(out string, out string, out DockRect, out int, out string, out DockRect, out bool)
+  nameWithType.vb: ToolBarSite.Deconstruct(String, String, DockRect, Integer, String, DockRect, Boolean)
 - uid: SmartDock.ToolBarSite.Deconstruct*
   name: Deconstruct
   href: api/generated/SmartDock.ToolBarSite.html#SmartDock_ToolBarSite_Deconstruct_
