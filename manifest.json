@@ -111,6 +111,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/generated/SmartDock.DockAutoHideButton.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/generated/SmartDock.DockAutoHideButton.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "SmartDock.DockAutoHideButton",
+      "Summary": "<p sourcefile=\"api/generated/SmartDock.DockAutoHideButton.yml\" sourcestartlinenumber=\"1\">One button on an auto-hide strip. The default template paints the dock palette.\nA host replaces the look with an implicit <xref href=\"System.Windows.Style\" data-throw-if-not-resolved=\"false\"></xref> or a new <xref href=\"System.Windows.Controls.Control.Template\" data-throw-if-not-resolved=\"false\"></xref>.\nClick, keyboard activation, and the drag that floats the pane stay on this control.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/generated/SmartDock.DockCaption.yml",
       "output": {
         ".html": {
@@ -163,7 +177,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "SmartDock.DockCompare",
-      "Summary": "<p sourcefile=\"api/generated/SmartDock.DockCompare.yml\" sourcestartlinenumber=\"1\">Structural equality for layouts. Doubles match exactly, which is what a JSON round-trip preserves.</p>\n"
+      "Summary": "<p sourcefile=\"api/generated/SmartDock.DockCompare.yml\" sourcestartlinenumber=\"1\">Structural equality for layouts. Doubles match exactly, which is what a JSON round-trip preserves.\n<xref href=\"SmartDock.DockPane.PreviousGroupId\" data-throw-if-not-resolved=\"false\"></xref> is not compared; the host's revert check reads that id itself.</p>\n"
     },
     {
       "type": "ManagedReference",

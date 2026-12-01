@@ -198,7 +198,7 @@ public static class SampleContent
     DockEdit.Select(layout, &quot;program&quot;);
 }
 </code></pre>
-<p><code>DockManager.AutoHidePane</code> and <code>DockManager.PinPane</code> do the same on a live manager. The flyout is a native child window of the dock, so it paints above <code>HwndHost</code> content in other panes. Because it is a separate window, it opens at full size instead of sliding in.</p>
+<p><code>DockManager.AutoHidePane</code> and <code>DockManager.PinPane</code> do the same on a live manager. The flyout is a native child window of the dock, so it paints above <code>HwndHost</code> content in other panes. Because it is a separate window, it opens at full size instead of sliding in. Each strip entry is a <code>DockAutoHideButton</code>. Click it, or press it from the keyboard, to open that flyout. Hovering does not. <a href="styling.html">Styling and templates</a> is how to change the button's look.</p>
 <h2 id="drag-and-drop-guides">Drag and drop guides</h2>
 <p>Drag a tab along its strip to reorder it. Drag it off the strip to float the pane, then release over a guide to dock it.</p>
 <p>While you drag, the dock shows a compass over the tab group under the pointer and one button at the middle of each edge of the host.</p>

@@ -119,6 +119,13 @@ the drop stays a float dock, not an auto-hide. No allocations.</p>
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="SmartDock.DockAutoHideButton.html">DockAutoHideButton</a></dt>
+      <dd><p>One button on an auto-hide strip. The default template paints the dock palette.
+A host replaces the look with an implicit <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.style">Style</a> or a new <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.controls.control.template">Template</a>.
+Click, keyboard activation, and the drag that floats the pane stay on this control.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="SmartDock.DockCaption.html">DockCaption</a></dt>
       <dd><p>A caption bar the user drags. The default template paints the dock palette.
 A host replaces the look with an implicit <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.style">Style</a> or a new <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.windows.controls.control.template">Template</a>.
@@ -135,7 +142,8 @@ Float, auto-hide, save layout, and load layout have no default key.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="SmartDock.DockCompare.html">DockCompare</a></dt>
-      <dd><p>Structural equality for layouts. Doubles match exactly, which is what a JSON round-trip preserves.</p>
+      <dd><p>Structural equality for layouts. Doubles match exactly, which is what a JSON round-trip preserves.
+<a class="xref" href="SmartDock.DockPane.html#SmartDock_DockPane_PreviousGroupId">PreviousGroupId</a> is not compared; the host's revert check reads that id itself.</p>
 </dd>
     </dl>
     <dl class="jumplist">
