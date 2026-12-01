@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.16.11 (2026-12-01)
+
+- Resizing a floating toolbar uses the same gesture as the other resizes. Escape or a lost capture restores the size from the press, and releasing the button saves the new size once.
+- An auto-hide strip button is a `DockAutoHideButton`. A host style can replace its padding, font, border, rotation, and hover fill, and the default look is unchanged. `IsActive` is true while that pane's flyout is open.
+
 ## 0.16.10 (2026-11-29)
 
 - Fixed: pressing a toolbar grip in a main-window tray closed an open auto-hide flyout, so the toolbar could not be dragged into it. The flyout now stays open for a grip drag, including from a pane in a floating window, and closes when the drag ends, unless the toolbar was docked in it.
